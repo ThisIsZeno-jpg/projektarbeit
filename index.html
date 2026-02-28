@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weihnachtsfeier 2026 – Hoffmann Automobil AG</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --dark-green: #1B3A2D;
+  --bordeaux: #6B2D3E;
+  --gold: #C9A84C;
+  --warm-white: #FAF7F0;
+  --cream: #F5F0E6;
+  --text-dark: #1A1A1A;
+  --text-light: #FAF7F0;
+  --shadow: 0 4px 30px rgba(0,0,0,0.12);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Montserrat', sans-serif; color: var(--text-dark); background: var(--warm-white); overflow-x: hidden; }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; width: 100%; z-index: 1000;
+  background: rgba(27,58,45,0.95); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.3);
+  transition: all 0.3s;
+}
+nav .nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.8rem 2rem;
+}
+nav .logo {
+  font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--gold);
+  letter-spacing: 0.05em; font-weight: 700;
+}
+nav .logo span { color: var(--text-light); font-weight: 400; }
+nav ul { list-style: none; display: flex; gap: 0.2rem; }
+nav ul li a {
+  color: var(--text-light); text-decoration: none; font-size: 0.78rem;
+  font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 0.5rem 0.8rem; border-radius: 4px; transition: all 0.25s;
+}
+nav ul li a:hover, nav ul li a.active { background: rgba(201,168,76,0.2); color: var(--gold); }
+
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 5px; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--gold); transition: 0.3s; }
+
+/* HERO */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(160deg, var(--dark-green) 0%, #0F2318 50%, var(--bordeaux) 100%);
+  position: relative; overflow: hidden; text-align: center; padding: 2rem;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 20%, rgba(201,168,76,0.08) 0%, transparent 50%),
+              radial-gradient(ellipse at 70% 80%, rgba(107,45,62,0.15) 0%, transparent 50%);
+}
+.hero::after {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.hero-content { position: relative; z-index: 1; max-width: 700px; }
+.hero-badge {
+  display: inline-block; padding: 0.4rem 1.5rem; border: 1px solid var(--gold);
+  border-radius: 50px; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 2rem;
+  animation: fadeDown 0.8s ease-out;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 6vw, 4.5rem);
+  color: var(--text-light); line-height: 1.15; margin-bottom: 0.5rem;
+  animation: fadeDown 0.8s ease-out 0.2s both;
+}
+.hero h1 em { color: var(--gold); font-style: italic; }
+.hero .subtitle {
+  font-size: 1.05rem; color: rgba(250,247,240,0.7); margin-bottom: 2.5rem;
+  font-weight: 300; letter-spacing: 0.03em;
+  animation: fadeDown 0.8s ease-out 0.4s both;
+}
+.hero-details {
+  display: flex; gap: 2.5rem; justify-content: center; flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+  animation: fadeDown 0.8s ease-out 0.6s both;
+}
+.hero-details .detail { text-align: center; }
+.hero-details .detail .label {
+  font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.15em;
+  color: var(--gold); margin-bottom: 0.3rem;
+}
+.hero-details .detail .value {
+  font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--text-light);
+}
+.cta-btn {
+  display: inline-block; padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, var(--gold), #D4B85C);
+  color: var(--dark-green); font-weight: 700; font-size: 0.85rem;
+  letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none;
+  border-radius: 4px; transition: all 0.3s; box-shadow: 0 4px 20px rgba(201,168,76,0.3);
+  animation: fadeDown 0.8s ease-out 0.8s both;
+}
+.cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.4); }
+
+/* SECTIONS */
+section { padding: 5rem 2rem; }
+.section-inner { max-width: 1000px; margin: 0 auto; }
+.section-label {
+  font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.2em;
+  color: var(--gold); margin-bottom: 0.5rem;
+}
+.section-title {
+  font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: var(--dark-green); margin-bottom: 1rem; line-height: 1.2;
+}
+.section-desc { font-size: 0.95rem; color: #555; max-width: 650px; line-height: 1.7; margin-bottom: 2.5rem; }
+
+/* LOCATION */
+#lokalitaet { background: var(--cream); }
+.location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }
+.location-card {
+  background: white; border-radius: 12px; padding: 2rem; box-shadow: var(--shadow);
+}
+.location-card h3 {
+  font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--dark-green);
+  margin-bottom: 0.8rem;
+}
+.location-card p { font-size: 0.88rem; line-height: 1.7; color: #555; margin-bottom: 0.5rem; }
+.location-card .icon-label {
+  display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem;
+  font-size: 0.88rem; color: #444;
+}
+.location-card .icon-label .icon {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: rgba(27,58,45,0.08); display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; flex-shrink: 0;
+}
+.map-placeholder {
+  width: 100%; height: 250px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--dark-green), #2a5a45);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.1rem;
+  margin-top: 1.5rem; position: relative; overflow: hidden;
+}
+.map-placeholder::before {
+  content: ''; position: absolute; inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23C9A84C' fill-opacity='0.06'%3E%3Cpath d='M20 0l20 20-20 20L0 20z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.map-placeholder span { position: relative; z-index: 1; }
+
+.transport-table { width: 100%; margin-top: 1rem; border-collapse: collapse; }
+.transport-table th {
+  background: var(--dark-green); color: var(--text-light);
+  padding: 0.7rem 1rem; font-size: 0.75rem; text-transform: uppercase;
+  letter-spacing: 0.08em; text-align: left;
+}
+.transport-table td { padding: 0.7rem 1rem; font-size: 0.88rem; border-bottom: 1px solid #eee; }
+
+/* PROGRAMM */
+#programm { background: var(--warm-white); }
+.timeline { position: relative; padding-left: 3rem; }
+.timeline::before {
+  content: ''; position: absolute; left: 12px; top: 0; bottom: 0;
+  width: 2px; background: linear-gradient(to bottom, var(--gold), var(--bordeaux));
+}
+.timeline-item { position: relative; margin-bottom: 2rem; }
+.timeline-item::before {
+  content: ''; position: absolute; left: -3rem; top: 0.3rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--gold); border: 3px solid var(--warm-white);
+  box-shadow: 0 0 0 2px var(--gold);
+}
+.timeline-item .time {
+  font-size: 0.75rem; font-weight: 700; color: var(--gold);
+  letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.2rem;
+}
+.timeline-item h3 {
+  font-family: 'Playfair Display', serif; font-size: 1.15rem;
+  color: var(--dark-green); margin-bottom: 0.3rem;
+}
+.timeline-item p { font-size: 0.85rem; color: #666; line-height: 1.6; }
+
+/* CATERING */
+#catering { background: var(--dark-green); color: var(--text-light); }
+#catering .section-label { color: var(--gold); }
+#catering .section-title { color: var(--text-light); }
+#catering .section-desc { color: rgba(250,247,240,0.65); }
+
+.menu-courses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 3rem; }
+.course-card {
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 12px; padding: 1.8rem; transition: all 0.3s;
+}
+.course-card:hover { background: rgba(255,255,255,0.1); border-color: var(--gold); transform: translateY(-4px); }
+.course-card .course-label {
+  font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.2em;
+  color: var(--gold); margin-bottom: 0.8rem;
+}
+.course-card h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 1rem; }
+.course-card .option { margin-bottom: 0.8rem; }
+.course-card .option .tag {
+  display: inline-block; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 3px;
+  margin-bottom: 0.25rem;
+}
+.course-card .option .tag.meat { background: rgba(180,80,80,0.3); color: #f0a0a0; }
+.course-card .option .tag.fish { background: rgba(80,130,180,0.3); color: #a0c8f0; }
+.course-card .option .tag.veg { background: rgba(80,160,80,0.3); color: #a0e0a0; }
+.course-card .option p { font-size: 0.85rem; color: rgba(250,247,240,0.8); line-height: 1.5; }
+
+.drinks-section { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.drinks-col h3 {
+  font-family: 'Playfair Display', serif; font-size: 1rem;
+  color: var(--gold); margin-bottom: 0.8rem;
+}
+.drinks-col ul { list-style: none; }
+.drinks-col ul li {
+  font-size: 0.85rem; color: rgba(250,247,240,0.75); padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+/* DRESSCODE */
+#dresscode { background: var(--cream); }
+.dresscode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.dresscode-card {
+  background: white; border-radius: 12px; padding: 2rem; box-shadow: var(--shadow); text-align: center;
+}
+.dresscode-card .emoji { font-size: 2.5rem; margin-bottom: 1rem; }
+.dresscode-card h3 { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--dark-green); margin-bottom: 0.6rem; }
+.dresscode-card p { font-size: 0.85rem; color: #666; line-height: 1.6; }
+
+/* FAQ */
+#faq { background: var(--warm-white); }
+.faq-list { max-width: 750px; }
+.faq-item {
+  border-bottom: 1px solid #e0ddd5; padding: 1.2rem 0; cursor: pointer;
+}
+.faq-item summary {
+  font-weight: 600; font-size: 0.95rem; color: var(--dark-green);
+  list-style: none; display: flex; justify-content: space-between; align-items: center;
+}
+.faq-item summary::after { content: '+'; font-size: 1.3rem; color: var(--gold); transition: 0.3s; }
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { font-size: 0.88rem; color: #666; line-height: 1.7; padding-top: 0.8rem; }
+
+/* ANMELDUNG */
+#anmeldung {
+  background: linear-gradient(160deg, var(--bordeaux), var(--dark-green));
+  color: var(--text-light);
+}
+#anmeldung .section-title { color: var(--text-light); }
+#anmeldung .section-desc { color: rgba(250,247,240,0.65); }
+.form-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem;
+  max-width: 700px;
+}
+.form-group { display: flex; flex-direction: column; gap: 0.3rem; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label {
+  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--gold); font-weight: 600;
+}
+.form-group input, .form-group select, .form-group textarea {
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(201,168,76,0.3);
+  border-radius: 6px; padding: 0.75rem 1rem; color: var(--text-light);
+  font-family: 'Montserrat', sans-serif; font-size: 0.88rem;
+  transition: border-color 0.3s;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  outline: none; border-color: var(--gold);
+}
+.form-group select option { background: var(--dark-green); color: white; }
+.form-group textarea { resize: vertical; min-height: 80px; }
+.submit-btn {
+  grid-column: 1 / -1; margin-top: 0.5rem;
+  padding: 1rem 2.5rem; background: linear-gradient(135deg, var(--gold), #D4B85C);
+  color: var(--dark-green); font-weight: 700; font-size: 0.85rem;
+  letter-spacing: 0.1em; text-transform: uppercase; border: none;
+  border-radius: 6px; cursor: pointer; transition: all 0.3s;
+  font-family: 'Montserrat', sans-serif;
+}
+.submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.3); }
+
+/* KONTAKT */
+#kontakt { background: var(--cream); }
+.contact-cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; }
+.contact-card {
+  background: white; border-radius: 12px; padding: 1.8rem; box-shadow: var(--shadow); text-align: center;
+}
+.contact-card .icon { font-size: 1.8rem; margin-bottom: 0.8rem; }
+.contact-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--dark-green); margin-bottom: 0.4rem; }
+.contact-card p { font-size: 0.85rem; color: #666; line-height: 1.5; }
+
+/* FOOTER */
+footer {
+  background: var(--dark-green); color: rgba(250,247,240,0.5);
+  text-align: center; padding: 2.5rem 2rem;
+  font-size: 0.78rem; letter-spacing: 0.03em;
+}
+footer .footer-logo {
+  font-family: 'Playfair Display', serif; color: var(--gold);
+  font-size: 1rem; margin-bottom: 0.5rem;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease-out; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav ul { display: none; position: absolute; top: 100%; left: 0; right: 0; 
+    background: rgba(27,58,45,0.98); flex-direction: column; padding: 1rem; }
+  nav ul.open { display: flex; }
+  nav ul li a { display: block; padding: 0.7rem 1rem; }
+  .hamburger { display: flex; }
+  .hero-details { gap: 1.5rem; }
+  .location-grid, .menu-courses, .dresscode-grid, .contact-cards { grid-template-columns: 1fr; }
+  .drinks-section { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-group.full { grid-column: 1; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">HOFFMANN <span>Automobil AG</span></div>
+    <div class="hamburger" onclick="document.querySelector('nav ul').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </div>
+    <ul>
+      <li><a href="#home" class="active">Start</a></li>
+      <li><a href="#lokalitaet">Lokalität</a></li>
+      <li><a href="#programm">Programm</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#dresscode">Dresscode</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#anmeldung">Anmeldung</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO / STARTSEITE -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">Hoffmann Automobil AG</div>
+    <h1>Weihnachtsfeier <em>2026</em></h1>
+    <p class="subtitle">Ein festlicher Abend in einzigartiger automobiler Atmosphäre – umgeben von historischen Fahrzeugen, kulinarischen Highlights und der Hoffmann Racing Championship.</p>
+    <div class="hero-details">
+      <div class="detail">
+        <div class="label">Datum</div>
+        <div class="value">12. Dezember 2026</div>
+      </div>
+      <div class="detail">
+        <div class="label">Beginn</div>
+        <div class="value">17:30 Uhr</div>
+      </div>
+      <div class="detail">
+        <div class="label">Ort</div>
+        <div class="value">Pantheon Muttenz</div>
+      </div>
+      <div class="detail">
+        <div class="label">Dresscode</div>
+        <div class="value">Festlich-Elegant</div>
+      </div>
+    </div>
+    <a href="#anmeldung" class="cta-btn">Jetzt anmelden</a>
+  </div>
+</section>
+
+<!-- LOKALITÄT -->
+<section id="lokalitaet">
+  <div class="section-inner">
+    <div class="section-label">Location</div>
+    <div class="section-title">Pantheon Basel, Muttenz</div>
+    <div class="section-desc">Eine einzigartige Oldtimer-Atmosphäre mit professioneller Eventinfrastruktur – thematisch ideal zur Automobilbranche der Hoffmann Automobil AG.</div>
+    <div class="location-grid reveal">
+      <div>
+        <div class="location-card">
+          <h3>Adresse & Anfahrt</h3>
+          <div class="icon-label"><div class="icon">📍</div><span>Pantheon Basel, Hofackerstrasse 68, 4132 Muttenz</span></div>
+          <div class="icon-label"><div class="icon">🚋</div><span>Tram- und Bushaltestellen in unmittelbarer Nähe</span></div>
+          <div class="icon-label"><div class="icon">🚗</div><span>Ausreichend Parkplätze vorhanden</span></div>
+          <div class="icon-label"><div class="icon">🚌</div><span>Organisierte Carfahrt ab Hauptsitz</span></div>
+        </div>
+        <table class="transport-table" style="margin-top:1.2rem">
+          <thead><tr><th>Abfahrt</th><th>Treffpunkt</th><th>Rückfahrt</th></tr></thead>
+          <tbody><tr><td>16:45 Uhr</td><td>Hauptsitz Hoffmann AG</td><td>00:00 / 01:00 Uhr</td></tr></tbody>
+        </table>
+      </div>
+      <div>
+        <div class="location-card">
+          <h3>Über die Location</h3>
+          <p>Das Pantheon Basel verbindet historische Fahrzeuge mit moderner Eventtechnik. Die grosszügige Hallenstruktur bietet Platz für rund 100 Gäste an eleganten Rundtischen, eine Bühne, eine Simulator-Zone und eine Tanzfläche.</p>
+          <p style="margin-top:0.8rem">Die ausgestellten Oldtimer schaffen ein exklusives Ambiente und verstärken den thematischen Bezug zur Automobilbranche.</p>
+        </div>
+        <div class="map-placeholder" style="margin-top:1.2rem">
+          <span>📍 Pantheon Basel – Muttenz</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMM -->
+<section id="programm">
+  <div class="section-inner">
+    <div class="section-label">Ablauf</div>
+    <div class="section-title">Programm des Abends</div>
+    <div class="section-desc">Ein Abend voller Genuss, Spannung und Gemeinschaft – von der eleganten Begrüssung bis zum Racing-Finale.</div>
+    <div class="timeline reveal">
+      <div class="timeline-item"><div class="time">17:30 Uhr</div><h3>Welcome Apéro</h3><p>Empfang mit Prosecco oder alkoholfreiem Welcome-Drink. Start der Simulator-Zeitslots und Eröffnung der Fotobox.</p></div>
+      <div class="timeline-item"><div class="time">18:45 Uhr</div><h3>Offizielle Begrüssung</h3><p>Ansprache der Geschäftsleitung mit Jahresrückblick, Dank und Motivation für das kommende Geschäftsjahr.</p></div>
+      <div class="timeline-item"><div class="time">19:00 Uhr</div><h3>3-Gang-Dinner</h3><p>Vorspeise, Hauptgang und Dessert – serviert an elegant dekorierten 10er-Rundtischen. Live-Rennzeiten auf Screens.</p></div>
+      <div class="timeline-item"><div class="time">20:30 Uhr</div><h3>Showbarkeeper Performance</h3><p>20–30 Minuten Flair-Show mit Präsentation des exklusiven Signature-Drinks und Publikumsinteraktion.</p></div>
+      <div class="timeline-item"><div class="time">22:00 Uhr</div><h3>Racing Finale & Siegerehrung</h3><p>Die fünf schnellsten Fahrerinnen und Fahrer treten im moderierten Live-Finale an. Siegerehrung auf dem Podest mit Preisverleihung.</p></div>
+      <div class="timeline-item"><div class="time">22:30 Uhr</div><h3>Party & DJ</h3><p>Eröffnung der Tanzfläche, Cocktailbar und Fotobox – der gesellige Ausklang des Abends.</p></div>
+      <div class="timeline-item"><div class="time">23:30 Uhr</div><h3>Midnight Snack</h3><p>Hot Dog Deluxe und Mini-Burger als Stärkung für die Partygruppe.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATERING -->
+<section id="catering">
+  <div class="section-inner">
+    <div class="section-label">Kulinarik</div>
+    <div class="section-title">Unser 3-Gang-Menü</div>
+    <div class="section-desc">Moderne Küche mit saisonalen und regionalen Produkten – serviert an festlich gedeckten Rundtischen.</div>
+    <div class="menu-courses reveal">
+      <div class="course-card">
+        <div class="course-label">Erster Gang</div>
+        <h3>Vorspeise</h3>
+        <div class="option"><div class="tag meat">Fleisch</div><p>Rindercarpaccio mit Rucola, Parmesan und Trüffelöl</p></div>
+        <div class="option"><div class="tag fish">Fisch</div><p>Rauchlachs mit Dill-Senf-Sauce und Nüsslisalat</p></div>
+        <div class="option"><div class="tag veg">Vegetarisch</div><p>Gebratener Ziegenkäse auf winterlichem Blattsalat mit Baumnüssen und Honig</p></div>
+      </div>
+      <div class="course-card">
+        <div class="course-label">Zweiter Gang</div>
+        <h3>Hauptgang</h3>
+        <div class="option"><div class="tag meat">Fleisch</div><p>Rindsfilet mit Portweinjus, Kartoffelgratin und saisonalem Gemüse</p></div>
+        <div class="option"><div class="tag fish">Fisch</div><p>Gebratenes Zanderfilet mit Safransauce, Wildreis und Marktgemüse</p></div>
+        <div class="option"><div class="tag veg">Vegetarisch</div><p>Steinpilz-Risotto mit Parmesan und gebratenem Gemüse</p></div>
+      </div>
+      <div class="course-card">
+        <div class="course-label">Dritter Gang</div>
+        <h3>Dessert</h3>
+        <div class="option"><p style="color:rgba(250,247,240,0.85);margin-top:0.5rem">Schokoladen-Fondant mit Vanilleglace und Beeren</p></div>
+        <div class="option" style="margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(201,168,76,0.2)"><div class="course-label">Midnight Snack</div><p style="color:rgba(250,247,240,0.85)">Hot Dog Deluxe & Mini-Burger</p></div>
+      </div>
+    </div>
+    <div class="drinks-section reveal">
+      <div class="drinks-col">
+        <h3>Alkoholfrei</h3>
+        <ul>
+          <li>Mineralwasser (mit / ohne)</li>
+          <li>Softdrinks</li>
+          <li>Hausgemachte Limonade</li>
+          <li>Mocktails</li>
+          <li>Kaffee & Tee</li>
+        </ul>
+      </div>
+      <div class="drinks-col">
+        <h3>Alkoholisch</h3>
+        <ul>
+          <li>Weiss- und Rotwein</li>
+          <li>Prosecco</li>
+          <li>Bier</li>
+          <li>Signature-Cocktail an der Showbar</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DRESSCODE -->
+<section id="dresscode">
+  <div class="section-inner">
+    <div class="section-label">Styling</div>
+    <div class="section-title">Dresscode: Festlich-Elegant</div>
+    <div class="section-desc">Passend zum Automotive-Elegant-Ambiente freuen wir uns auf Ihre stilvolle Abendgarderobe.</div>
+    <div class="dresscode-grid reveal">
+      <div class="dresscode-card">
+        <div class="emoji">👗</div>
+        <h3>Damen</h3>
+        <p>Elegantes Abendkleid oder schicker Hosenanzug in festlichen Farben. Accessoires in Gold oder dezenten Tönen runden das Outfit perfekt ab.</p>
+      </div>
+      <div class="dresscode-card">
+        <div class="emoji">🤵</div>
+        <h3>Herren</h3>
+        <p>Anzug mit Hemd, gerne mit Krawatte oder Fliege. Dunkle Farbtöne passen ideal zur festlichen Atmosphäre des Abends.</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:1.5rem;font-size:0.85rem;color:#888" class="reveal"><em>Tipp: Bequeme Schuhe empfohlen – es wird getanzt und am Simulator gefahren!</em></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-label">Fragen & Antworten</div>
+    <div class="section-title">Häufige Fragen</div>
+    <div class="section-desc">Alles Wichtige auf einen Blick.</div>
+    <div class="faq-list reveal">
+      <details class="faq-item"><summary>Wann und wo findet die Feier statt?</summary><p>Freitag, 12. Dezember 2026, ab 17:30 Uhr im Pantheon Basel, Muttenz.</p></details>
+      <details class="faq-item"><summary>Gibt es eine gemeinsame Anreise?</summary><p>Ja, ein organisierter Car fährt um 16:45 Uhr ab dem Hauptsitz. Rückfahrten sind um 00:00 und 01:00 Uhr geplant. Details finden Sie unter «Lokalität».</p></details>
+      <details class="faq-item"><summary>Was ist die Hoffmann Racing Championship?</summary><p>Ein Rennsimulator-Wettbewerb, bei dem alle Mitarbeitenden während des Abends teilnehmen können. Die fünf schnellsten Fahrerinnen und Fahrer treten im moderierten Finale gegeneinander an – mit Siegerehrung und Preisen!</p></details>
+      <details class="faq-item"><summary>Kann ich meine Menüwahl nachträglich ändern?</summary><p>Bitte wenden Sie sich direkt an Sören oder Tim. Änderungen sind bis eine Woche vor dem Event möglich.</p></details>
+      <details class="faq-item"><summary>Was ist der Dresscode?</summary><p>Festlich-Elegant. Nähere Hinweise und Inspiration finden Sie unter «Dresscode».</p></details>
+      <details class="faq-item"><summary>Bis wann muss ich mich anmelden?</summary><p>Bitte melden Sie sich bis spätestens 18. November 2026 über das Anmeldeformular an.</p></details>
+      <details class="faq-item"><summary>An wen kann ich mich bei Fragen wenden?</summary><p>Sören (Infrastruktur & Ablauf) und Tim (Catering & Gästeerlebnis) stehen Ihnen gerne zur Verfügung. Kontaktdaten finden Sie unter «Kontakt».</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ANMELDUNG -->
+<section id="anmeldung">
+  <div class="section-inner">
+    <div class="section-label" style="color:var(--gold)">Teilnahme</div>
+    <div class="section-title">Jetzt anmelden</div>
+    <div class="section-desc">Sichern Sie sich Ihren Platz und wählen Sie Ihr Menü. Anmeldefrist: 18. November 2026.</div>
+    <div class="form-grid reveal">
+      <div class="form-group"><label>Vorname</label><input type="text" placeholder="Max"></div>
+      <div class="form-group"><label>Nachname</label><input type="text" placeholder="Muster"></div>
+      <div class="form-group"><label>Abteilung</label>
+        <select><option>Bitte wählen</option><option>Werkstatt</option><option>Verkauf</option><option>Administration</option></select>
+      </div>
+      <div class="form-group"><label>Teilnahme</label>
+        <select><option>Ja, ich nehme teil</option><option>Nein, leider nicht</option></select>
+      </div>
+      <div class="form-group"><label>Vorspeise</label>
+        <select><option>Bitte wählen</option><option>Fleisch – Rindercarpaccio</option><option>Fisch – Rauchlachs</option><option>Vegetarisch – Ziegenkäse</option></select>
+      </div>
+      <div class="form-group"><label>Hauptgang</label>
+        <select><option>Bitte wählen</option><option>Fleisch – Rindsfilet</option><option>Fisch – Zanderfilet</option><option>Vegetarisch – Steinpilz-Risotto</option></select>
+      </div>
+      <div class="form-group full"><label>Allergien / Unverträglichkeiten</label><textarea placeholder="z. B. Laktoseintoleranz, Nussallergie…"></textarea></div>
+      <div class="form-group"><label>Organisierte Carfahrt</label>
+        <select><option>Ja, ich nutze den Car</option><option>Nein, individuelle Anreise</option></select>
+      </div>
+      <div class="form-group"><label>Rückfahrt Car</label>
+        <select><option>00:00 Uhr</option><option>01:00 Uhr</option><option>Nicht benötigt</option></select>
+      </div>
+      <button class="submit-btn" onclick="alert('Vielen Dank für Ihre Anmeldung! Sie erhalten eine Bestätigung per E-Mail.')">Anmeldung absenden</button>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+  <div class="section-inner">
+    <div class="section-label">Bei Fragen</div>
+    <div class="section-title">Kontakt</div>
+    <div class="section-desc">Sören und Tim stehen Ihnen bei allen Fragen zur Weihnachtsfeier gerne zur Verfügung.</div>
+    <div class="contact-cards reveal">
+      <div class="contact-card">
+        <div class="icon">👤</div>
+        <h3>Sören</h3>
+        <p>Infrastruktur & Ablauf<br>Racing Championship</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">👤</div>
+        <h3>Tim</h3>
+        <p>Catering & Gästeerlebnis<br>Kommunikation</p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">✉️</div>
+        <h3>E-Mail</h3>
+        <p>weihnachtsfeier@<br>hoffmann-automobil.ch<br><span style="font-size:0.75rem;color:#999">Mo–Fr, 08:00–17:00 Uhr</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">HOFFMANN Automobil AG</div>
+  <p>Weihnachtsfeier 2026 – Freitag, 12. Dezember – Pantheon Muttenz</p>
+  <p style="margin-top:0.5rem;font-size:0.7rem;opacity:0.5">© 2026 Hoffmann Automobil AG. Interne Veranstaltung.</p>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }});
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Active nav
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('nav ul li a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (scrollY >= s.offsetTop - 120) current = s.getAttribute('id'); });
+  navLinks.forEach(a => {
+    a.classList.remove('active');
+    if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
